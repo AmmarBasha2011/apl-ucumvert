@@ -1,20 +1,20 @@
 {
-  "name": "ucumvert",
-  "package": "ucumvert",
-  "version": "1.0.0",
-  "title": "مكتبة ucumvert — مكتبة ucumvert للغة APL للغة APL",
-  "description": "مكتبة ucumvert للغة APL. كلمات عربية للغة APL تلف حزمة ucumvert.",
-  "entry": "ucumvert_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ucumvert"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ucumvert"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ucumvert"
+ "name": "ucumvert",
+ "package": "ucumvert",
+ "version": "1.0.0",
+ "title": "مكتبة ucumvert للغة APL",
+ "description": "مكتبة ucumvert للغة APL. كلمات عربية للغة APL تلف حزمة ucumvert.",
+ "entry": "ucumvert_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ucumvert"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ucumvert"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ucumvert"
 }
