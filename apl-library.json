@@ -3,7 +3,7 @@
  "package": "ucumvert",
  "version": "1.0.0",
  "title": "مكتبة ucumvert للغة APL",
- "description": "مكتبة ucumvert للغة APL. كلمات عربية للغة APL تلف حزمة ucumvert.",
+ "description": "تحويل وحدات القياس الطبية UCUM بأسماء عربية: التحليل والوحدات.",
  "entry": "ucumvert_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
